@@ -1,0 +1,17 @@
+*{
+    margin: auto;
+ font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+header{
+    background-color: white !important;
+} 
+nav{
+    background-color: #73C25C !important;
+}
+main{
+    padding-top: 1cm;
+    padding-bottom: 1cm !important;   
+}
+footer{
+ background-color: #73C25C !important;
+}
